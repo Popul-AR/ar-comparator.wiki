@@ -1,7 +1,0 @@
-Welcome to the ar-comparator wiki!
-
-
-| ARkit| ARcore         | Snap AR        | Spark AR      | 8thWall      | Niantic ARdk   | WebXR API      | OpenXR API    |
-| :--- |     :---:      |     :---:      |     :---:     |     :---:    |     :---:      |     :---:      |       ---:    |
-| git status   | git status     | git status     | git status    |
-| git diff     | git diff       | git diff       | git diff      | 
